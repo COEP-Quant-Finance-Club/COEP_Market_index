@@ -33,13 +33,13 @@
   "CONSUMER_DURABLES": {
     "sector": "CONSUMER_DURABLES",
     "constituents_count": 0,
-    "latest_index_value": 333.35,
+    "latest_index_value": 333.36,
     "weights_percentage": {}
   },
   "LOGISTICS": {
     "sector": "LOGISTICS",
     "constituents_count": 30,
-    "latest_index_value": 460.7,
+    "latest_index_value": 460.48,
     "weights_percentage": {
       "ADANIPORTS": 40.8138,
       "INDIGO": 19.3093,
@@ -188,7 +188,7 @@
   "PAPER_AND_PACKAGING": {
     "sector": "PAPER_AND_PACKAGING",
     "constituents_count": 20,
-    "latest_index_value": 716.01,
+    "latest_index_value": 716.18,
     "weights_percentage": {
       "INOXINDIA": 20.548,
       "GRWRHITECH": 18.1173,
@@ -218,10 +218,16 @@
     "latest_index_value": 356.51,
     "weights_percentage": {}
   },
+  "HEALTHCARE_SERVICES": {
+    "sector": "HEALTHCARE_SERVICES",
+    "constituents_count": 0,
+    "latest_index_value": 410.54,
+    "weights_percentage": {}
+  },
   "RETAIL": {
     "sector": "RETAIL",
     "constituents_count": 18,
-    "latest_index_value": 973.5,
+    "latest_index_value": 973.25,
     "weights_percentage": {
       "DMART": 35.5749,
       "TRENT": 20.9182,
@@ -243,22 +249,96 @@
       "KALAMANDIR": 0.1841
     }
   },
-  "HEALTHCARE_SERVICES": {
-    "sector": "HEALTHCARE_SERVICES",
-    "constituents_count": 0,
-    "latest_index_value": 408.88,
-    "weights_percentage": {}
-  },
   "CHEMICALS": {
     "sector": "CHEMICALS",
-    "constituents_count": 0,
-    "latest_index_value": 765.41,
-    "weights_percentage": {}
+    "constituents_count": 79,
+    "latest_index_value": 762.35,
+    "weights_percentage": {
+      "SOLARINDS": 15.4457,
+      "PIDILITIND": 14.7563,
+      "SRF": 7.2902,
+      "LINDEINDIA": 5.2981,
+      "FLUOROCHEM": 4.6371,
+      "GODREJIND": 4.1412,
+      "HSCL": 3.6766,
+      "NAVINFLUOR": 3.5599,
+      "DEEPAKNTR": 2.0766,
+      "DEEPAKFERT": 1.8329,
+      "AETHER": 1.7485,
+      "ATUL": 1.7411,
+      "CASTROLIND": 1.687,
+      "TATACHEM": 1.6114,
+      "AARTIIND": 1.5996,
+      "BASF": 1.4663,
+      "DCMSHRIRAM": 1.4476,
+      "FINEORG": 1.3663,
+      "ANURAS": 1.313,
+      "PRIVISCL": 1.2962,
+      "VINATIORGA": 1.2439,
+      "PCBL": 1.1544,
+      "JUBLINGREA": 1.0666,
+      "SUDEEPPHRM": 0.8602,
+      "ALKYLAMINE": 0.8447,
+      "SUDARSCHEM": 0.7555,
+      "CLEAN": 0.7072,
+      "RAIN": 0.6992,
+      "GNFC": 0.6822,
+      "ELANTAS": 0.678,
+      "BALAMINES": 0.6503,
+      "GALAXYSURF": 0.6365,
+      "ACI": 0.6322,
+      "NEOGEN": 0.5213,
+      "LXCHEM": 0.4664,
+      "GULFOILLUB": 0.4642,
+      "EPIGRAL": 0.463,
+      "GUJALKALI": 0.4574,
+      "FCL": 0.4255,
+      "REFEX": 0.4002,
+      "VISHNU": 0.3929,
+      "TATVA": 0.3719,
+      "GHCL": 0.3709,
+      "ELLEN": 0.3552,
+      "FOSECOIND": 0.3512,
+      "YASHO": 0.3417,
+      "PREMEXPLN": 0.3285,
+      "GRAUWEIL": 0.3095,
+      "CHEMPLASTS": 0.2952,
+      "APCOTEXIND": 0.2685,
+      "DDEVPLSTIK": 0.2633,
+      "STALLION": 0.2592,
+      "JUBLCPL": 0.2589,
+      "ROSSARI": 0.2504,
+      "NOCIL": 0.2468,
+      "KIRIINDUS": 0.2439,
+      "VEEDOL": 0.2249,
+      "CAMLINFINE": 0.2207,
+      "TIRUMALCHM": 0.1866,
+      "JGCHEM": 0.1828,
+      "TINNARUBR": 0.1827,
+      "GOCLCORP": 0.1814,
+      "SHK": 0.1797,
+      "KOTIC": 0.1625,
+      "NITTAGELA": 0.16,
+      "VIDHIING": 0.1432,
+      "IGPL": 0.1283,
+      "PAUSHAKLTD": 0.128,
+      "UNIENTER": 0.1246,
+      "INDOBORAX": 0.1232,
+      "OAL": 0.1159,
+      "SHREEPUSHK": 0.1155,
+      "PLATIND": 0.1155,
+      "GULPOLY": 0.1139,
+      "ANDHRSUGAR": 0.108,
+      "ULTRAMAR": 0.1023,
+      "GRPLTD": 0.0988,
+      "AMNPLST": 0.0987,
+      "GEMAROMA": 0.0946
+    }
   },
   "SUGAR_AND_BIOENERGY": {
     "sector": "SUGAR_AND_BIOENERGY",
     "constituents_count": 9,
-    "latest_index_value": 282.9,
+    "latest_index_value": 286.1,
     "weights_percentage": {
       "EIDPARRY": 26.308,
       "BALRAMCHIN": 25.1406,
@@ -274,7 +354,7 @@
   "INFORMATION_TECHNOLOGY": {
     "sector": "INFORMATION_TECHNOLOGY",
     "constituents_count": 85,
-    "latest_index_value": 396.78,
+    "latest_index_value": 396.89,
     "weights_percentage": {
       "TCS": 27.8315,
       "INFY": 14.4119,
@@ -366,7 +446,7 @@
   "METALS_AND_MINING": {
     "sector": "METALS_AND_MINING",
     "constituents_count": 110,
-    "latest_index_value": 577.04,
+    "latest_index_value": 577.31,
     "weights_percentage": {
       "JSWSTEEL": 10.3523,
       "COALINDIA": 8.9864,
@@ -506,7 +586,7 @@
   "BUILDING_MATERIALS": {
     "sector": "BUILDING_MATERIALS",
     "constituents_count": 69,
-    "latest_index_value": 395.56,
+    "latest_index_value": 395.55,
     "weights_percentage": {
       "GRASIM": 37.5274,
       "KPRMILL": 6.476,
@@ -582,7 +662,7 @@
   "INFRASTRUCTURE": {
     "sector": "INFRASTRUCTURE",
     "constituents_count": 38,
-    "latest_index_value": 556.39,
+    "latest_index_value": 556.3,
     "weights_percentage": {
       "ADANIENT": 58.2163,
       "RVNL": 6.6523,
@@ -624,26 +704,6 @@
       "RIIL": 0.1565
     }
   },
-  "MEDIA_AND_ENTERTAINMENT": {
-    "sector": "MEDIA_AND_ENTERTAINMENT",
-    "constituents_count": 13,
-    "latest_index_value": 107.61,
-    "weights_percentage": {
-      "PFOCUS": 18.924,
-      "SUNTV": 16.1649,
-      "DOMS": 11.3552,
-      "NAZARA": 9.4347,
-      "PVRINOX": 8.8019,
-      "ZEEL": 8.5337,
-      "SAREGAMA": 8.0647,
-      "TIPSMUSIC": 7.5325,
-      "NETWORK18": 3.7179,
-      "NAVNETEDUL": 2.683,
-      "FLAIR": 2.2419,
-      "SIGNPOST": 1.3932,
-      "JAGRAN": 1.1524
-    }
-  },
   "FINANCIAL_INFRASTRUCTURE": {
     "sector": "FINANCIAL_INFRASTRUCTURE",
     "constituents_count": 11,
@@ -662,10 +722,36 @@
       "PRECAM": 0.3941
     }
   },
+  "MEDIA_AND_ENTERTAINMENT": {
+    "sector": "MEDIA_AND_ENTERTAINMENT",
+    "constituents_count": 13,
+    "latest_index_value": 107.75,
+    "weights_percentage": {
+      "PFOCUS": 18.924,
+      "SUNTV": 16.1649,
+      "DOMS": 11.3552,
+      "NAZARA": 9.4347,
+      "PVRINOX": 8.8019,
+      "ZEEL": 8.5337,
+      "SAREGAMA": 8.0647,
+      "TIPSMUSIC": 7.5325,
+      "NETWORK18": 3.7179,
+      "NAVNETEDUL": 2.683,
+      "FLAIR": 2.2419,
+      "SIGNPOST": 1.3932,
+      "JAGRAN": 1.1524
+    }
+  },
+  "CAPITAL_GOODS": {
+    "sector": "CAPITAL_GOODS",
+    "constituents_count": 0,
+    "latest_index_value": 577.52,
+    "weights_percentage": {}
+  },
   "REAL_ESTATE": {
     "sector": "REAL_ESTATE",
     "constituents_count": 47,
-    "latest_index_value": 557.72,
+    "latest_index_value": 557.23,
     "weights_percentage": {
       "DLF": 20.6712,
       "LODHA": 14.7949,
@@ -716,16 +802,10 @@
       "ARIHANT": 0.1318
     }
   },
-  "CAPITAL_GOODS": {
-    "sector": "CAPITAL_GOODS",
-    "constituents_count": 0,
-    "latest_index_value": 577.5,
-    "weights_percentage": {}
-  },
   "TEXTILES_APPAREL": {
     "sector": "TEXTILES_APPAREL",
     "constituents_count": 9,
-    "latest_index_value": 329.44,
+    "latest_index_value": 328.34,
     "weights_percentage": {
       "PAGEIND": 43.063,
       "VTL": 17.0548,
@@ -786,10 +866,16 @@
       "ARIS": 0.2429
     }
   },
+  "FINANCIAL_SERVICES": {
+    "sector": "FINANCIAL_SERVICES",
+    "constituents_count": 0,
+    "latest_index_value": 463.05,
+    "weights_percentage": {}
+  },
   "POWER_AND_UTILITIES": {
     "sector": "POWER_AND_UTILITIES",
     "constituents_count": 28,
-    "latest_index_value": 585.25,
+    "latest_index_value": 585.23,
     "weights_percentage": {
       "ADANIPOWER": 19.6203,
       "NTPC": 16.0314,
@@ -821,16 +907,10 @@
       "GREENPOWER": 0.056
     }
   },
-  "FINANCIAL_SERVICES": {
-    "sector": "FINANCIAL_SERVICES",
-    "constituents_count": 0,
-    "latest_index_value": 463.04,
-    "weights_percentage": {}
-  },
   "RENEWABLE_ENERGY": {
     "sector": "RENEWABLE_ENERGY",
     "constituents_count": 15,
-    "latest_index_value": 311.24,
+    "latest_index_value": 310.38,
     "weights_percentage": {
       "WAAREEENER": 22.3173,
       "SUZLON": 20.6301,
@@ -852,7 +932,7 @@
   "ELECTRONICS_EMS": {
     "sector": "ELECTRONICS_EMS",
     "constituents_count": 21,
-    "latest_index_value": 2011.63,
+    "latest_index_value": 2025.39,
     "weights_percentage": {
       "DIXON": 24.4244,
       "CPPLUS": 12.0589,
@@ -877,29 +957,10 @@
       "VOEPL": 0.445
     }
   },
-  "HOSPITALITY": {
-    "sector": "HOSPITALITY",
-    "constituents_count": 0,
-    "latest_index_value": 277.08,
-    "weights_percentage": {}
-  },
-  "FOOTWEAR_AND_ACCESSORIES": {
-    "sector": "FOOTWEAR_AND_ACCESSORIES",
-    "constituents_count": 6,
-    "latest_index_value": 268.17,
-    "weights_percentage": {
-      "METROBRAND": 43.653,
-      "RELAXO": 15.7212,
-      "BATAINDIA": 13.8981,
-      "REDTAPE": 10.9833,
-      "CAMPUS": 10.3736,
-      "MAYURUNIQ": 5.3708
-    }
-  },
   "TELECOMMUNICATIONS": {
     "sector": "TELECOMMUNICATIONS",
     "constituents_count": 19,
-    "latest_index_value": 102.11,
+    "latest_index_value": 102.03,
     "weights_percentage": {
       "BHARTIARTL": 71.2885,
       "IDEA": 8.7662,
@@ -925,13 +986,48 @@
   "AUTOMOBILES": {
     "sector": "AUTOMOBILES",
     "constituents_count": 0,
-    "latest_index_value": 422.49,
+    "latest_index_value": 422.64,
     "weights_percentage": {}
+  },
+  "HOSPITALITY": {
+    "sector": "HOSPITALITY",
+    "constituents_count": 0,
+    "latest_index_value": 277.09,
+    "weights_percentage": {}
+  },
+  "FOOTWEAR_AND_ACCESSORIES": {
+    "sector": "FOOTWEAR_AND_ACCESSORIES",
+    "constituents_count": 6,
+    "latest_index_value": 268.17,
+    "weights_percentage": {
+      "METROBRAND": 43.653,
+      "RELAXO": 15.7212,
+      "BATAINDIA": 13.8981,
+      "REDTAPE": 10.9833,
+      "CAMPUS": 10.3736,
+      "MAYURUNIQ": 5.3708
+    }
+  },
+  "DEFENCE": {
+    "sector": "DEFENCE",
+    "constituents_count": 9,
+    "latest_index_value": 1790.03,
+    "weights_percentage": {
+      "HAL": 35.5465,
+      "BEL": 34.4062,
+      "MAZDOCK": 10.7535,
+      "BDL": 5.2954,
+      "COCHINSHIP": 4.2573,
+      "GRSE": 3.4159,
+      "DATAPATTNS": 2.9829,
+      "ZENTEC": 1.856,
+      "SWANDEF": 1.4864
+    }
   },
   "JEWELLERY": {
     "sector": "JEWELLERY",
     "constituents_count": 20,
-    "latest_index_value": 953.08,
+    "latest_index_value": 953.03,
     "weights_percentage": {
       "TITAN": 71.4823,
       "KALYANKJIL": 10.1973,
@@ -955,26 +1051,10 @@
       "LGHL": 0.1758
     }
   },
-  "DEFENCE": {
-    "sector": "DEFENCE",
-    "constituents_count": 9,
-    "latest_index_value": 1790.09,
-    "weights_percentage": {
-      "HAL": 35.5465,
-      "BEL": 34.4062,
-      "MAZDOCK": 10.7535,
-      "BDL": 5.2954,
-      "COCHINSHIP": 4.2573,
-      "GRSE": 3.4159,
-      "DATAPATTNS": 2.9829,
-      "ZENTEC": 1.856,
-      "SWANDEF": 1.4864
-    }
-  },
   "BANKING": {
     "sector": "BANKING",
     "constituents_count": 41,
-    "latest_index_value": 190.18,
+    "latest_index_value": 190.17,
     "weights_percentage": {
       "HDFCBANK": 20.9238,
       "ICICIBANK": 18.8003,
